@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": "p1001",
+    "name": "Formal Shirt Blue",
+    "category": "formal shirt",
+    "price": 2500,
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "product_id": "p1002",
+    "name": "Casual Jeans",
+    "category": "jeans",
+    "price": 3200,
+    "sizes": ["M", "L", "XL"]
+  },
+  {
+    "product_id": "p1003",
+    "name": "T-Shirt White",
+    "category": "t-shirt",
+    "price": 1200,
+    "sizes": ["S", "M", "L"]
+  },
+  {
+    "product_id": "p1004",
+    "name": "Formal Shirt White",
+    "category": "formal shirt",
+    "price": 2900,
+    "sizes": ["M", "L", "XL"]
+  },
+  {
+    "product_id": "p1005",
+    "name": "Leather Jacket",
+    "category": "jacket",
+    "price": 5000,
+    "sizes": ["L", "XL"]
+  }
+]

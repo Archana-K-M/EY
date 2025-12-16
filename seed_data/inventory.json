@@ -1,0 +1,22 @@
+{
+  "p1001": {
+    "default_store": { "quantity": 10 },
+    "store_1": { "quantity": 0 }
+  },
+  "p1002": {
+    "default_store": { "quantity": 4 },
+    "store_1": { "quantity": 15 }
+  },
+  "p1003": {
+    "default_store": { "quantity": 7 },
+    "store_1": { "quantity": 2 }
+  },
+  "p1004": {
+    "default_store": { "quantity": 0 },
+    "store_1": { "quantity": 1 }
+  },
+  "p1005": {
+    "default_store": { "quantity": 5 },
+    "store_1": { "quantity": 0 }
+  }
+}
